@@ -14,7 +14,7 @@ export const site = {
   tagline: "Design & Build",
 
   /** TODO: ganti dengan domain final setelah deploy. Dipakai sitemap & metadata. */
-  url: "https://gsa-web.vercel.app",
+  url: "https://gsa-web-tawny.vercel.app",
 
   description:
     "Griyo Sumber Agung — spesialis design & build, desain interior, workshop furniture, kusen kayu dan aluminium, serta renovasi rumah dan kantor.",
